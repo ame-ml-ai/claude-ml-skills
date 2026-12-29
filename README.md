@@ -93,6 +93,8 @@ Explain it and implement the core idea in PyTorch.
 
 ## Contributing
 
+See the [contribution guide](CONTRIBUTING.md) for CPU setup, tests and starter issues.
+
 Issues and pull requests are welcome, especially bug reports from real papers where the skill got something wrong. To add an example, follow the layout in [`examples/`](examples), include the output of the final run, and make sure `python main.py --test` passes in CI.
 
 ## License
